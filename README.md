@@ -1,6 +1,6 @@
 Do you fly also pylon races (F3D, F3E, F3R)? Then try the GPS F3X Tracker Pylon-racing for Ethos! See https://github.com/MiRe-CZ/gpsF3XTracker-Pylon-for-Ethos
 
-# GPS F3X Tracker for Ethos Version 1.9
+# GPS F3X Tracker for Ethos Version 1.10
 Note: F3B tasks have not been tested till now!
 
 ### Installation guide and user manual
@@ -247,9 +247,9 @@ You can set the Flight correction factor manually or you can set its best value 
 	<img width="393" alt="image" src="https://github.com/user-attachments/assets/5b9366b1-de47-44a1-8c0d-a8e72fdd5364" />
 
 - Change of value is in the Tracker accepted only during status "waiting for start...". However value of the source can be changed anytime and the Tracker will accept it when goes again into the status "waiting for start..."!
-- Change of value is announced by voice, be patient as Ethos chains voice messages
+- Change of value is announced by voice message. To mitigate overloading of Ethos voice system, announcement of value happens only after 0.3s from its last change
 - Last value is stored in the item "Flight correction factor", you can see it in the operation widget
-- After landing configure the item "Flight correction factor management" as empty – in this way you will fix the found best value of the correction factor.   It is expected to use this function only when a new model is configured or its hardware (sensors, receiver) has changed, so the "Flight correction factor management" configuration item is not mandatory and should stay generally empty to avoid unexpected change of the correction factor!
+- It is expected to use this function only when a new model is configured or its hardware (sensors, receiver) has changed. Configuration item "Flight correction factor management" is not permanent, so it will be empty after Ethos restarting – in this way the found best value of the correction factor will be fixed and unexpected change of the correction factor is avoided.
 
 <a name="Management_of_course_length_difference"></a>
 ## 11. Management of course length difference
@@ -322,6 +322,9 @@ V1.9:
 - Fixed compatibility issue with new Ethos versions (1.6.4, …, 26.1.0, …)
 - Fixed management of course direction
 - Correction of error situation when some control switch is not configured
+
+V1.10:
+- Change in management of the correction factor,  course length difference and course direction difference - announcement of a new value happens only after 0.3s from its last change
 
 <a name="Developmentplan"></a>
 ## 14. Development plan
